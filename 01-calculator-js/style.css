@@ -1,0 +1,136 @@
+@font-face {
+  font-family: "Digital"; /* نام دلخواهی که می‌خوای برای فونت استفاده کنی */
+  src: url("Digital7.ttf") format("truetype"); /* مسیر فایل فونت */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffffff, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  direction: ltr;
+}
+
+.calculator {
+  width: 320px;
+  background: #010124;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.display {
+  padding: 20px;
+  text-align: left;
+}
+
+#result {
+  width: 100%;
+  background: #97c3e1;
+  /* border: none; */
+  /* outline: none; */
+  color: #000000;
+  font-size: 2.5rem;
+  text-align: left;
+  height: 60px;
+  direction: ltr;
+  font-weight: 500;
+  font-family: "Digital", monospace;
+  /* letter-spacing: -1px; */
+  padding-left: 5px;
+}
+
+.buttons {
+  display: grid;
+  /* grid-template-columns: repeat(4, 1fr); */
+  gap: 1px;
+  background: #16213e;
+  grid-template-columns: 25% 25% 25% 25%;
+}
+
+.btn {
+  border: none;
+  outline: none;
+  padding: 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  background: #0c1844;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #97c3e1;
+  color: #0c1844;
+}
+
+.number,
+.zero {
+  color: #fff;
+}
+
+.operator {
+  color: #97c3e1;
+  font-weight: bold;
+}
+
+.operator:hover {
+  color: #0c1844;
+  background: #97c3e1;
+}
+
+.equals {
+  grid-row: span 2;
+  background: #97c3e1;
+  color: #0c1844;
+  font-weight: bold;
+  border-bottom: #0c1844 solid 4px;
+}
+
+.equals:hover {
+  background: #0c1844;
+  color: #97c3e1;
+  border: #97c3e1 solid 4px;
+  border-right: #97c3e1 solid 8px;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.clear,
+.backspace {
+  background: #97c3e1;
+  color: #0c1844;
+}
+
+.clear:hover,
+.backspace:hover {
+  height: 100%;
+  background: #0c1844;
+  color: #97c3e1;
+  box-sizing: border-box;
+}
+
+.history {
+  width: 100%;
+  text-align: center;
+  font-family: "Iranian Sans", sans-serif;
+  border-top: #97c3e1 solid 4px;
+  border-bottom: #97c3e1 solid 4px;
+}
+
+.history:hover {
+  border-radius: 0 0 20px 20px;
+  border-left: 8px #97c3e1 solid;
+}

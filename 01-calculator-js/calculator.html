@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ماشین حساب | پروژه جاوااسکریپت</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="font" href="Segment7.otf" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="display">
+        <input type="text" id="result" readonly placeholder="0" />
+      </div>
+      <div class="buttons">
+        <button class="btn clear " onclick="clearDisplay()">
+          <i class="bi bi-x-circle"></i>
+        </button>
+        <button class="btn backspace " onclick="backspace()">
+          <i class="bi bi-backspace"></i>
+        </button>
+        <button class="btn operator" onclick="appendOperator('/')">÷</button>
+        <button class="btn operator" onclick="appendOperator('*')">×</button>
+
+        <button class="btn number" onclick="appendNumber('7')">7</button>
+        <button class="btn number" onclick="appendNumber('8')">8</button>
+        <button class="btn number" onclick="appendNumber('9')">9</button>
+        <button class="btn operator" onclick="appendOperator('-')">-</button>
+
+        <button class="btn number" onclick="appendNumber('4')">4</button>
+        <button class="btn number" onclick="appendNumber('5')">5</button>
+        <button class="btn number" onclick="appendNumber('6')">6</button>
+        <button class="btn operator" onclick="appendOperator('+')">+</button>
+
+        <button class="btn number" onclick="appendNumber('1')">1</button>
+        <button class="btn number" onclick="appendNumber('2')">2</button>
+        <button class="btn number" onclick="appendNumber('3')">3</button>
+        <button class="btn equals" onclick="calculate()" rowspan="2">=</button>
+
+        <button class="btn number zero" onclick="appendNumber('0')">0</button>
+        <button class="btn number" onclick="appendNumber('.')">.</button>
+      </div>
+      <div>
+        <button class="btn equals history" onclick="showHistory()"> تاریخچه</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
